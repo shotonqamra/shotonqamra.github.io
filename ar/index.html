@@ -213,6 +213,15 @@ textarea{min-height:120px;resize:vertical}
 .ep.wide .pbtn{left:auto;top:auto;right:22px;bottom:22px;margin:0}
 @media (max-width:900px){.ep.wide{flex-direction:column}.ep.wide .thumb{flex:none}.ep.wide .ti{font-size:21px}.ep.wide .meta{padding:16px 18px 20px}.ep.wide .pbtn{transform:scale(.68);transform-origin:100% 100%;right:12px;bottom:12px}}
 .vbox .frame.wide{height:auto;width:min(92vw,1280px);max-height:86vh;aspect-ratio:16/9}
+/* clients */
+.cl-grid{list-style:none;margin:34px 0 0;padding:0;display:grid;grid-template-columns:repeat(7,1fr);border-top:1px solid var(--line);border-inline-start:1px solid var(--line)}
+.cl{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;min-height:176px;padding:26px 10px 18px;border-bottom:1px solid var(--line);border-inline-end:1px solid var(--line);text-align:center}
+.cl .lg{position:relative;display:flex;align-items:center;justify-content:center;height:104px;width:100%}
+.cl img{display:block;max-width:92%;height:auto;max-height:104px}
+.cl .nm{font-weight:700;font-size:13px;line-height:1.4;color:var(--muted);max-width:100%;overflow-wrap:anywhere;text-wrap:balance}
+@media (max-width:1100px){.cl-grid{grid-template-columns:repeat(5,1fr)}}
+@media (max-width:900px){.cl-grid{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:560px){.cl-grid{grid-template-columns:repeat(2,1fr)}.cl{min-height:148px;padding:20px 10px 14px;gap:10px}.cl .lg{height:84px}.cl img{max-height:84px;max-width:84%}.cl .nm{font-size:12px}.cl:last-child:nth-child(odd){grid-column:1/-1}}
 .vbox iframe{width:100%;height:100%;border:0;display:block}
 .vbox .x{position:absolute;top:max(14px,env(safe-area-inset-top,0px));right:max(14px,env(safe-area-inset-right,0px));width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:rgba(22,11,34,.9);color:#fff;font:700 22px var(--display);cursor:pointer}
 .vbox .yt{position:absolute;bottom:max(14px,env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);color:var(--soft);font-weight:700;font-size:14px}
@@ -337,6 +346,36 @@ footer small{color:var(--muted)}
         </div>
       </div>
     </div>
+  </div>
+</section>
+
+<section id="clients">
+  <div class="wrap">
+    <div class="eyebrow" data-en="Clients" data-ar="اشتغلنا معاهم">اشتغلنا معاهم</div>
+    <h2 data-en="Trusted by" data-ar="ناس وثقت في قمرة">ناس وثقت في قمرة</h2>
+    <ul class="cl-grid">
+      <li class="cl"><div class="lg"><img src="/img/clients/madc.webp" width="197" height="71" alt="MADC" loading="lazy" decoding="async"></div><div class="nm" data-en="MADC" data-ar="MADC">MADC</div></li>
+      <li class="cl"><div class="lg"><img src="/img/clients/talabat.webp" width="204" height="68" alt="Talabat" loading="lazy" decoding="async"></div><div class="nm" data-en="Talabat" data-ar="طلبات">طلبات</div></li>
+      <li class="cl"><div class="lg"><img src="/img/clients/mohesr.webp" width="104" height="104" alt="Ministry of Higher Education and Scientific Research" loading="lazy" decoding="async"></div><div class="nm" data-en="Ministry of Higher Education and Scientific Research" data-ar="وزارة التعليم العالي والبحث العلمي">وزارة التعليم العالي والبحث العلمي</div></li>
+      <li class="cl"><div class="lg"><img src="/img/clients/scu.webp" width="104" height="104" alt="Suez Canal University" loading="lazy" decoding="async"></div><div class="nm" data-en="Suez Canal University" data-ar="جامعة قناة السويس">جامعة قناة السويس</div></li>
+      <li class="cl"><div class="lg"><img src="/img/clients/ninu.webp" width="104" height="104" alt="New Ismailia National University" loading="lazy" decoding="async"></div><div class="nm" data-en="New Ismailia National University" data-ar="جامعة الإسماعيلية الجديدة الأهلية">جامعة الإسماعيلية الجديدة الأهلية</div></li>
+      <li class="cl"><div class="lg"><img src="/img/clients/linens.webp" width="220" height="41" alt="Linens & More" loading="lazy" decoding="async"></div><div class="nm" data-en="Linens & More" data-ar="Linens & More">Linens & More</div></li>
+      <li class="cl"><div class="lg"><img src="/img/clients/daddysgym.webp" width="97" height="104" alt="Daddy’s Gym" loading="lazy" decoding="async"></div><div class="nm" data-en="Daddy’s Gym" data-ar="Daddy’s Gym">Daddy’s Gym</div></li>
+      <li class="cl"><div class="lg"><img src="/img/clients/gabr.webp" width="73" height="104" alt="Gabr Pharmacies" loading="lazy" decoding="async"></div><div class="nm" data-en="Gabr Pharmacies" data-ar="صيدليات جبر">صيدليات جبر</div></li>
+      <li class="cl"><div class="lg"><img src="/img/clients/donia.webp" width="220" height="58" alt="Donia’s Touch" loading="lazy" decoding="async"></div><div class="nm" data-en="Donia’s Touch" data-ar="Donia’s Touch">Donia’s Touch</div></li>
+      <li class="cl"><div class="lg"><img src="/img/clients/archyard.webp" width="220" height="30" alt="ArchYard" loading="lazy" decoding="async"></div><div class="nm" data-en="ArchYard" data-ar="ArchYard">ArchYard</div></li>
+      <li class="cl"><div class="lg"><img src="/img/clients/dynatech.webp" width="122" height="104" alt="Dynatech Innovations" loading="lazy" decoding="async"></div><div class="nm" data-en="Dynatech Innovations" data-ar="Dynatech Innovations">Dynatech Innovations</div></li>
+      <li class="cl"><div class="lg"><img src="/img/clients/candylava.webp" width="103" height="104" alt="Candy Lava" loading="lazy" decoding="async"></div><div class="nm" data-en="Candy Lava" data-ar="Candy Lava">Candy Lava</div></li>
+      <li class="cl"><div class="lg"><img src="/img/clients/euegiene.webp" width="220" height="38" alt="Euegiene" loading="lazy" decoding="async"></div><div class="nm" data-en="Euegiene" data-ar="Euegiene">Euegiene</div></li>
+      <li class="cl"><div class="lg"><img src="/img/clients/firstcup.webp" width="85" height="104" alt="First Cup" loading="lazy" decoding="async"></div><div class="nm" data-en="First Cup" data-ar="First Cup">First Cup</div></li>
+      <li class="cl"><div class="lg"><img src="/img/clients/bardawil.webp" width="99" height="104" alt="Al Bardawil Farms" loading="lazy" decoding="async"></div><div class="nm" data-en="Al Bardawil Farms" data-ar="مزارع البردويل">مزارع البردويل</div></li>
+      <li class="cl"><div class="lg"><img src="/img/clients/qaiser.webp" width="126" height="104" alt="El Qaiser Delivery" loading="lazy" decoding="async"></div><div class="nm" data-en="El Qaiser Delivery" data-ar="القيصر دليفري">القيصر دليفري</div></li>
+      <li class="cl"><div class="lg"><img src="/img/clients/readysteadygo.webp" width="141" height="99" alt="Ready Steady Go" loading="lazy" decoding="async"></div><div class="nm" data-en="Ready Steady Go" data-ar="Ready Steady Go">Ready Steady Go</div></li>
+      <li class="cl"><div class="lg"><img src="/img/clients/jumpnation.webp" width="220" height="44" alt="Jump Nation" loading="lazy" decoding="async"></div><div class="nm" data-en="Jump Nation" data-ar="Jump Nation">Jump Nation</div></li>
+      <li class="cl"><div class="lg"><img src="/img/clients/truekoncept.webp" width="220" height="45" alt="True Koncept" loading="lazy" decoding="async"></div><div class="nm" data-en="True Koncept" data-ar="True Koncept">True Koncept</div></li>
+      <li class="cl"><div class="lg"><img src="/img/clients/avanzo.webp" width="220" height="25" alt="Avanzo" loading="lazy" decoding="async"></div><div class="nm" data-en="Avanzo" data-ar="Avanzo">Avanzo</div></li>
+      <li class="cl"><div class="lg"><img src="/img/clients/altiqnea.webp" width="208" height="67" alt="Al Tiqnea" loading="lazy" decoding="async"></div><div class="nm" data-en="Al Tiqnea" data-ar="Al Tiqnea">Al Tiqnea</div></li>
+    </ul>
   </div>
 </section>
 
