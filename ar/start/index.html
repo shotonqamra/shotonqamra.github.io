@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ابدأ مشروعك · قمرة</title>
+<meta name="description" content="احكيلنا عن مشروعك، وخد عرض قمرة في ثواني.">
+<link rel="canonical" href="https://shotonqamra.com/ar/start/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<meta property="og:title" content="ابدأ مشروعك مع قمرة">
+<meta property="og:image" content="https://shotonqamra.com/img/og.jpg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;900&family=Tajawal:wght@500;700;800;900&display=swap">
+<style>
+:root{--bg:#000;--ink:#EDE6FA;--soft:#BEB0D7;--mute:#8F7FAE;--line:rgba(170,120,255,.28);--violet:#AA78FF;--pink:#FF6CAC;--amber:#FFCC78}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:#000}
+body{background:radial-gradient(900px 600px at 100% -10%,rgba(170,120,255,.16),transparent 60%),#000;color:var(--ink);font-family:Tajawal,'Outfit',sans-serif;min-height:100vh;-webkit-font-smoothing:antialiased}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.mark{font-family:Outfit;font-weight:900;font-size:30px;letter-spacing:-1.5px;color:#fff;text-decoration:none;direction:ltr}
+.g{background:linear-gradient(90deg,var(--amber),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:linear-gradient(135deg,var(--amber),var(--pink));margin-left:2px}
+.lang{color:var(--soft);text-decoration:none;font-weight:700;font-size:14px;border:1px solid var(--line);border-radius:30px;padding:7px 14px}
+header{padding:36px 0 26px}
+.eyebrow{font-family:Outfit;font-weight:700;font-size:11px;letter-spacing:5px;color:var(--amber)}
+h1{font-weight:900;font-size:clamp(34px,6vw,52px);line-height:1.15;margin-top:10px}
+.lead{color:var(--soft);font-size:16.5px;line-height:1.75;margin-top:12px;max-width:620px;font-weight:700}
+.step{margin-top:34px}
+.sh{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.num{font-family:Outfit;font-weight:900;font-size:12px;color:#000;background:linear-gradient(135deg,var(--amber),var(--pink));border-radius:8px;padding:3px 8px}
+.sh h2{font-weight:900;font-size:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.pk input{position:absolute;opacity:0;pointer-events:none}
+.pk .box{display:block;height:100%;border:1.5px solid var(--line);border-radius:18px;padding:16px 18px;cursor:pointer;transition:.2s}
+.pk .box:hover{border-color:rgba(170,120,255,.6)}
+.pk input:checked+.box{border-color:var(--amber);background:linear-gradient(180deg,rgba(255,204,120,.10),rgba(255,108,172,.03))}
+.pk input:focus-visible+.box{outline:2px solid var(--violet);outline-offset:2px}
+.pk .k{display:block;font-family:Outfit;font-weight:800;font-size:9.5px;letter-spacing:3.5px;color:var(--amber)}
+.pk .t{display:block;font-weight:900;font-size:19px;margin-top:4px}
+.pk .d{display:block;color:var(--soft);font-size:13.5px;line-height:1.55;margin-top:4px;font-weight:700}
+.addon{display:flex;gap:12px;align-items:center;margin-top:12px;border:1.5px dashed rgba(170,120,255,.45);border-radius:16px;padding:14px 18px;cursor:pointer}
+.addon input{width:20px;height:20px;accent-color:#FF6CAC}
+.addon b{font-weight:900} .addon span{color:var(--soft);font-size:13.5px;font-weight:700}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fields .full{grid-column:1/-1}
+label.f span{display:block;font-weight:800;font-size:12.5px;color:var(--soft);margin-bottom:6px}
+label.f input,label.f select,label.f textarea{width:100%;background:#0B0614;border:1.5px solid var(--line);border-radius:14px;color:#fff;font:inherit;font-size:15.5px;padding:13px 14px;outline:none}
+label.f input:focus,label.f select:focus,label.f textarea:focus{border-color:var(--violet)}
+label.f textarea{min-height:110px;resize:vertical}
+.inv{border-color:#FF6CAC!important}
+.submit{margin:30px 0 14px;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:40px;padding:15px 28px;font:inherit;font-weight:900;font-size:16px;cursor:pointer;text-decoration:none}
+.btn.primary{background:linear-gradient(90deg,var(--amber),var(--pink));color:#000}
+.btn.ghost{background:transparent;color:#fff;border:1.5px solid var(--line)}
+.btn[disabled]{opacity:.6;cursor:wait}
+.note{color:var(--mute);font-size:13px;font-weight:700}
+.err{color:#FF6CAC;font-weight:800;font-size:14px;margin-top:8px;display:none}
+.done{display:none;text-align:center;padding:70px 0 40px}
+.done h2{font-weight:900;font-size:clamp(30px,5vw,44px);line-height:1.2;margin-top:10px}
+.done p{color:var(--soft);font-size:16.5px;line-height:1.75;margin:14px auto 0;max-width:560px;font-weight:700}
+.done .row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:26px}
+.ref{font-family:Outfit;font-weight:700;letter-spacing:2px;color:var(--amber);margin-top:14px}
+footer{border-top:1px solid var(--line);margin-top:50px;padding:22px 0 34px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-family:Outfit;font-size:13px;color:var(--soft);direction:ltr}
+footer a{color:var(--soft);text-decoration:none}
+@media(max-width:620px){.fields{grid-template-columns:1fr}}
+</style>
+<style id="light">
+:root{--bg:#FFFFFF;--ink:#160B22;--soft:#3A2D52;--mute:#6E6188;--line:rgba(62,28,104,.16);--amber:#E8901F;--pink:#E2407F;--violet:#8A55E6}
+body{background:radial-gradient(900px 600px at 0% -10%,rgba(170,120,255,.10),transparent 60%),#FFFFFF;color:var(--ink)}
+input,label.f select,label.f textarea{background:#F7F3FC;color:#160B22}
+input:checked+.box{background:linear-gradient(180deg,rgba(255,204,120,.18),rgba(255,108,172,.06))}
+.mark{color:#160B22}
+label.f input,label.f select,label.f textarea{background:#F7F3FC;color:#160B22}
+.btn.ghost{color:#160B22}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a class="mark" href="/ar/" aria-label="Qamra"><span class="g">q</span>amra<span class="dot"></span></a><a class="lang" href="/start/" lang="en">English</a></nav>
+
+<main id="main">
+<header>
+  <div class="eyebrow">START A PROJECT</div>
+  <h1>احكيلنا عن <span class="g">مشروعك.</span></h1>
+  <p class="lead">اختار الباقة الأقرب لمشروعك، واكتب لنا شوية تفاصيل. هيوصلك عرض قمرة بصيغة PDF في ثواني.</p>
+</header>
+
+<form id="brief" novalidate>
+  <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
+  <section class="step">
+    <div class="sh"><span class="num">01</span><h2>محتاج إيه؟</h2></div>
+    <div class="grid" id="pks"><label class="pk"><input type="radio" name="package" value="reel" required><span class="box"><span class="k">THE REEL</span><span class="t">الريل</span><span class="d">نص يوم تصوير، وريل واحد جاهز للنشر</span></span></label><label class="pk"><input type="radio" name="package" value="series"><span class="box"><span class="k">REEL SERIES</span><span class="t">سلسلة ريلز</span><span class="d">نص يوم تصوير، مع 3 ريلز بلغة بصرية واحدة</span></span></label><label class="pk"><input type="radio" name="package" value="film"><span class="box"><span class="k">BRAND FILM</span><span class="t">فيلم البراند</span><span class="d">يوم تصوير، وفيلم من دقيقة لـ 3 دقايق يحكي حكاية البراند</span></span></label><label class="pk"><input type="radio" name="package" value="signature"><span class="box"><span class="k">SIGNATURE DAY</span><span class="t">اليوم الكامل</span><span class="d">يوم تصوير، وفيلم براند مع 3 ريلز من نفس الإنتاج</span></span></label><label class="pk"><input type="radio" name="package" value="event"><span class="box"><span class="k">EVENT FILM</span><span class="t">فيلم الإيفنت</span><span class="d">تغطية نص يوم، وفيديو هايلايتس للإيفنت</span></span></label><label class="pk"><input type="radio" name="package" value="partner"><span class="box"><span class="k">CONTENT PARTNER</span><span class="t">شريك المحتوى</span><span class="d">يومين تصوير مع 8 ريلز كل شهر، بنفس الهوية</span></span></label><label class="pk"><input type="radio" name="package" value="bespoke"><span class="box"><span class="k">BESPOKE</span><span class="t">حاجة أكبر</span><span class="d">حملة أو إنتاج أكبر، بيتبني من الصفر</span></span></label></div>
+    <label class="addon"><input type="checkbox" name="stills" id="stills"><div><b>تصوير فوتو</b><br><span>فوتوجرافر بالإيديت، مع أي باقة</span></div></label>
+  </section>
+
+  <section class="step">
+    <div class="sh"><span class="num">02</span><h2>عنك</h2></div>
+    <div class="fields">
+      <label class="f"><span>الاسم</span><input name="name" id="f-name" required autocomplete="name"></label>
+      <label class="f"><span>البراند أو الشركة</span><input name="brand" id="f-brand" required autocomplete="organization"></label>
+      <label class="f"><span>رقم الواتساب</span><input name="whatsapp" id="f-wa" required type="tel" inputmode="tel" autocomplete="tel" dir="ltr"></label>
+      <label class="f"><span>الإيميل</span><input name="email" id="f-email" required type="email" autocomplete="email" dir="ltr"></label>
+    </div>
+  </section>
+
+  <section class="step">
+    <div class="sh"><span class="num">03</span><h2>المشروع</h2></div>
+    <div class="fields">
+      <label class="f"><span>المدينة</span><input name="city" id="f-city" placeholder="مثلًا: القاهرة"></label>
+      <label class="f"><span>الميعاد المتوقع</span><input name="date" id="f-date" type="date"></label>
+      <label class="f full"><span>الميزانية التقريبية</span><select name="budget" id="f-budget"><option value="unsure">لسه مش محدد</option><option value="under-10k">أقل من 10,000 جنيه</option><option value="10-25k">من 10,000 لـ 25,000 جنيه</option><option value="25-50k">من 25,000 لـ 50,000 جنيه</option><option value="50k+">أكتر من 50,000 جنيه</option></select></label>
+      <label class="f full"><span>احكيلنا أكتر (اختياري)</span><textarea name="notes" id="f-notes" placeholder="الفكرة، الهدف، أي ريفرنس بتحبه"></textarea></label>
+    </div>
+  </section>
+
+  <div class="submit">
+    <button class="btn primary" type="submit" id="go">ابعت واستلم العرض</button>
+    <span class="note">بياناتك بتوصل لقمرة بس.</span>
+  </div>
+  <div class="err" id="err"></div>
+</form>
+</main>
+
+<section class="done" id="done" aria-live="polite">
+  <div class="eyebrow">THANK YOU</div>
+  <h2 id="d-title"></h2>
+  <p id="d-text"></p>
+  <div class="ref" id="d-ref"></div>
+  <div class="row"><button class="btn primary" type="button" id="dl">حمّل العرض PDF</button><a class="btn ghost" id="wa" target="_blank" rel="noopener">أكد على واتساب</a></div>
+</section>
+
+<footer><span><span class="g" style="font-weight:800">Light in. Story out.</span></span><span><a href="https://wa.me/201132680684">+20 113 268 0684</a> · <a href="mailto:info@shotonqamra.com">info@shotonqamra.com</a> · <a href="/privacy/">Privacy</a></span></footer>
+</div>
+
+<script>
+const LANG='ar', AR=LANG==='ar';
+const PK={"reel": {"id": "reel", "k": "THE REEL", "en": "The Reel", "ar": "الريل", "den": "Half-day shoot, one polished reel", "dar": "نص يوم تصوير، وريل واحد جاهز للنشر", "p": 6000}, "series": {"id": "series", "k": "REEL SERIES", "en": "Reel Series", "ar": "سلسلة ريلز", "den": "Half-day shoot, three reels in one visual language", "dar": "نص يوم تصوير، مع 3 ريلز بلغة بصرية واحدة", "p": 11000}, "film": {"id": "film", "k": "BRAND FILM", "en": "Brand Film", "ar": "فيلم البراند", "den": "Full-day shoot, a one-to-three-minute film that tells your story", "dar": "يوم تصوير، وفيلم من دقيقة لـ 3 دقايق يحكي حكاية البراند", "p": 13000}, "signature": {"id": "signature", "k": "SIGNATURE DAY", "en": "Signature Day", "ar": "اليوم الكامل", "den": "Full-day shoot, a brand film and three reels from one production", "dar": "يوم تصوير، وفيلم براند مع 3 ريلز من نفس الإنتاج", "p": 20000}, "event": {"id": "event", "k": "EVENT FILM", "en": "Event Film", "ar": "فيلم الإيفنت", "den": "Half-day coverage, an event highlights film", "dar": "تغطية نص يوم، وفيديو هايلايتس للإيفنت", "p": 7000}, "partner": {"id": "partner", "k": "CONTENT PARTNER", "en": "Content Partner", "ar": "شريك المحتوى", "den": "Two shoot days and eight reels every month, one identity", "dar": "يومين تصوير مع 8 ريلز كل شهر، بنفس الهوية", "p": 24000, "per": true}, "bespoke": {"id": "bespoke", "k": "BESPOKE", "en": "Something bigger", "ar": "حاجة أكبر", "den": "A campaign or a larger production, built from scratch", "dar": "حملة أو إنتاج أكبر، بيتبني من الصفر", "p": 0}};
+const STILLS=4500, ENDPOINT='https://formspree.io/f/xeaglawb', WA='201132680684';
+const TX={"req": "كمّل الخانات المطلوبة.", "pk": "اختار الباقة الأقرب لمشروعك.", "fail": "حصلت مشكلة في الإرسال. جرّب تاني، أو كلمنا على واتساب.", "sending": "بيتبعت…", "tP": "عرضك جاهز.", "xP": "العرض اتحمّل على جهازك. لو حابب تأكد، ابعتلنا رقم العرض على واتساب.", "tB": "هنحضّرلك proposal مخصوص.", "xB": "مشروعك محتاج عرض مخصوص. هنراجع البريف ونبعتلك الـ proposal خلال 24 ساعة.", "waP": "أهلًا قمرة، عايز أأكد العرض رقم ", "waB": "أهلًا قمرة، بعتلكم بريف رقم "};
+const $=s=>document.querySelector(s);
+let LAST=null;
+
+function ref(){const d=new Date();const p=n=>String(n).padStart(2,'0');return 'Q-'+String(d.getFullYear()).slice(2)+p(d.getMonth()+1)+p(d.getDate())+'-'+Math.floor(1000+Math.random()*9000);}
+function fmt(n){return n.toLocaleString('en-US');}
+
+$('#brief').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const f=e.target, err=$('#err'); err.style.display='none';
+  f.querySelectorAll('.inv').forEach(x=>x.classList.remove('inv'));
+  const pkg=(f.querySelector('input[name=package]:checked')||{}).value;
+  let bad=false;
+  ['#f-name','#f-brand','#f-wa','#f-email'].forEach(s=>{const el=$(s);if(!el.value.trim()||!el.checkValidity()){el.classList.add('inv');bad=true;}});
+  if(!pkg){err.textContent=TX.pk;err.style.display='block';$('#pks').scrollIntoView({behavior:'smooth',block:'center'});return;}
+  if(bad){err.textContent=TX.req;err.style.display='block';return;}
+  const P=PK[pkg], bespoke=pkg==='bespoke'||f.budget.value==='50k+';
+  const d={ref:ref(),lang:LANG,pkg,name:f.name.value.trim(),brand:f.brand.value.trim(),wa:f.whatsapp.value.trim(),email:f.email.value.trim(),
+    city:f.city.value.trim(),date:f.date.value,budget:f.budget.options[f.budget.selectedIndex].text,notes:f.notes.value.trim(),stills:f.stills.checked,bespoke};
+  const fd=new FormData();
+  fd.append('_subject','New brief '+d.ref+' · '+P.en+(d.stills?' + Stills':'')+' · '+d.brand);
+  fd.append('reference',d.ref);fd.append('package',P.en+(P.p?' (from EGP '+fmt(P.p)+')':''));fd.append('stills',d.stills?'Yes (+EGP 4,500)':'No');
+  ['name','brand','wa','email','city','date','budget','notes'].forEach(k=>fd.append(k,d[k]||'-'));
+  fd.append('proposal_sent',bespoke?'No, bespoke proposal needed':'Yes, auto PDF');fd.append('language',LANG);
+  if(f._gotcha.value)return;
+  const b=$('#go'),lbl=b.textContent;b.disabled=true;b.textContent=TX.sending;
+  try{const r=await fetch(ENDPOINT,{method:'POST',body:fd,headers:{Accept:'application/json'}});if(!r.ok)throw 0;}
+  catch(_){b.disabled=false;b.textContent=lbl;err.textContent=TX.fail;err.style.display='block';return;}
+  LAST=d;
+  $('#main').style.display='none';$('#done').style.display='block';window.scrollTo(0,0);
+  $('#d-ref').textContent=d.ref;
+  if(bespoke){$('#d-title').textContent=TX.tB;$('#d-text').textContent=TX.xB;$('#dl').style.display='none';
+    $('#wa').href='https://wa.me/'+WA+'?text='+encodeURIComponent(TX.waB+d.ref);}
+  else{$('#d-title').textContent=TX.tP;$('#d-text').textContent=TX.xP;
+    $('#wa').href='https://wa.me/'+WA+'?text='+encodeURIComponent(TX.waP+d.ref);
+    try{await download(d);}catch(x){console.error(x);}}
+});
+$('#dl').addEventListener('click',()=>LAST&&download(LAST));
+
+/* ---------- proposal drawn on canvas, wrapped in a one-page PDF ---------- */
+async function fontsReady(){
+  const fs=['900 40px Outfit','700 20px Outfit','300 20px Outfit','900 40px Tajawal','800 20px Tajawal','700 20px Tajawal'];
+  try{await Promise.all(fs.map(x=>document.fonts.load(x)));}catch(_){}
+}
+async function download(d){
+  await fontsReady();
+  const W=794,H=1123,S=2.4,c=document.createElement('canvas');c.width=Math.round(W*S);c.height=Math.round(H*S);
+  const x=c.getContext('2d');x.scale(S,S);
+  draw(x,W,H,d);
+  const jpg=c.toDataURL('image/jpeg',0.93);
+  const blob=pdf(jpg,c.width,c.height);
+  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='Qamra_Proposal_'+d.ref+'.pdf';
+  document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove();},4000);
+}
+function grad(x,x0,x1){const g=x.createLinearGradient(x0,0,x1,0);g.addColorStop(0,'#FFCC78');g.addColorStop(1,'#FF6CAC');return g;}
+function wrap(x,t,maxW){const words=String(t).split(/\s+/);const lines=[];let cur='';for(const w of words){const tr=cur?cur+' '+w:w;if(x.measureText(tr).width>maxW&&cur){lines.push(cur);cur=w;}else cur=tr;}if(cur)lines.push(cur);return lines;}
+function draw(x,W,H,d){
+  const P=PK[d.pkg], L=56, R=W-56, AF=AR?"Tajawal, Outfit":"Outfit, Tajawal";
+  const S=(w,sz,fam)=>x.font=w+' '+sz+'px '+(fam||AF);
+  const side=AR?R:L;  // start edge
+  const T=(t,px,py,opt={})=>{x.save();x.direction=opt.dir||(AR?'rtl':'ltr');x.textAlign=opt.align||(AR?'right':'left');x.fillStyle=opt.fill||'#EDE6FA';x.fillText(t,px,py);x.restore();};
+  x.fillStyle='#000';x.fillRect(0,0,W,H);
+  const rg=x.createRadialGradient(AR?W+40:-40,-60,10,AR?W+40:-40,-60,520);rg.addColorStop(0,'rgba(170,120,255,.20)');rg.addColorStop(1,'rgba(170,120,255,0)');x.fillStyle=rg;x.fillRect(0,0,W,H);
+  // logo (always LTR, at start edge)
+  S(900,46,'Outfit');x.textBaseline='alphabetic';
+  const qw=x.measureText('q').width, aw=x.measureText('amra').width, lw=qw+aw+14;
+  const lx=AR?R-lw:L, ly=96;
+  x.save();x.direction='ltr';x.textAlign='left';x.fillStyle=grad(x,lx,lx+qw);x.fillText('q',lx,ly);x.fillStyle='#fff';x.fillText('amra',lx+qw-1,ly);
+  x.beginPath();x.arc(lx+qw+aw+6,ly-5,5,0,7);x.fillStyle=grad(x,lx+qw+aw,lx+qw+aw+12);x.fill();x.restore();
+  S(400,10.5,'Outfit');x.save();x.direction='ltr';x.textAlign='left';x.fillStyle='#8F7FAE';x.letterSpacing='4px';if(AR){x.textAlign='right';x.fillText('CREATIVE & PRODUCTION HOUSE',R+4,ly+24);}else x.fillText('CREATIVE & PRODUCTION HOUSE',lx,ly+24);x.restore();
+  // meta (end edge)
+  const me=AR?L:R, ma=AR?'left':'right';
+  S(700,10.5,'Outfit');x.save();x.letterSpacing='3px';T('PROPOSAL',me,70,{align:ma,dir:'ltr',fill:'#FFCC78'});x.restore();
+  S(700,13,'Outfit');T(d.ref,me,90,{align:ma,dir:'ltr'});
+  const today=new Date(), till=new Date(Date.now()+14*864e5);
+  const dfmt=t=>t.toLocaleDateString(AR?'ar-EG-u-nu-latn':'en-GB',{day:'numeric',month:'long',year:'numeric'});
+  S(700,11.5);T((AR?'التاريخ: ':'Date: ')+dfmt(today),me,108,{align:ma,fill:'#BEB0D7'});
+  T((AR?'ساري لحد: ':'Valid until: ')+dfmt(till),me,124,{align:ma,fill:'#BEB0D7'});
+  // title
+  let y=200;
+  S(800,12);T(AR?'العرض ده متحضّر لـ':'Prepared for',side,y-42,{fill:'#8F7FAE'});
+  S(900,36);T(d.brand,side,y);
+  S(700,13.5);T([d.name,'⁦'+d.wa+'⁩','⁦'+d.email+'⁩'].join('  ·  '),side,y+28,{fill:'#BEB0D7'});
+  // line
+  y+=52;const lg=x.createLinearGradient(L,0,R,0);lg.addColorStop(AR?1:0,'#FF6CAC');lg.addColorStop(AR?.5:.5,'#FFCC78');lg.addColorStop(AR?0:1,'rgba(255,204,120,0)');x.fillStyle=lg;x.fillRect(L,y,R-L,2);
+  // package box
+  y+=26;const bh=d.stills?186:136;
+  x.save();x.beginPath();x.roundRect(L,y,R-L,bh,18);x.fillStyle='rgba(255,204,120,.07)';x.fill();x.lineWidth=1.5;x.strokeStyle='rgba(255,204,120,.55)';x.stroke();x.restore();
+  const bi=AR?R-26:L+26, be=AR?L+26:R-26, bea=AR?'left':'right';
+  S(800,10,'Outfit');x.save();x.letterSpacing='3.5px';T(P.k,bi,y+34,{fill:'#FFCC78',dir:'ltr'});x.restore();
+  S(900,26);T(AR?P.ar:P.en,bi,y+68);
+  S(700,13.5);T(AR?P.dar:P.den,bi,y+94,{fill:'#BEB0D7'});
+  S(700,11);T(AR?'تبدأ من':'From',be,y+40,{align:bea,fill:'#8F7FAE'});
+  S(900,30,'Outfit');const pr='EGP '+fmt(P.p);x.save();x.direction='ltr';x.textAlign=bea;const pw=x.measureText(pr).width;const px0=AR?be:be-pw;x.fillStyle=grad(x,px0,px0+pw);x.fillText(pr,be,y+76);x.restore();
+  if(P.per){S(700,11);T(AR?'شهريًا':'per month',be,y+96,{align:bea,fill:'#8F7FAE'});}
+  if(d.stills){x.fillStyle='rgba(170,120,255,.25)';x.fillRect(L+26,y+126,R-L-52,1);
+    S(900,16);T(AR?'تصوير فوتو':'Stills',bi,y+158);S(700,12.5);T(AR?'فوتوجرافر بالإيديت':'A photographer with full edit',bi,y+176,{fill:'#BEB0D7'});
+    S(900,20,'Outfit');x.save();x.direction='ltr';x.textAlign=bea;x.fillStyle='#FFCC78';x.fillText('+ EGP '+fmt(STILLS),be,y+166);x.restore();}
+  y+=bh+30;
+  // total
+  const total=P.p+(d.stills?STILLS:0);
+  S(800,14);T(AR?'إجمالي الاستثمار المبدئي':'Starting investment',side,y,{fill:'#BEB0D7'});
+  S(900,24,'Outfit');x.save();x.direction='ltr';x.textAlign=AR?'left':'right';x.fillStyle='#fff';x.fillText('EGP '+fmt(total),AR?L:R,y+2);x.restore();
+  y+=16;x.fillStyle='rgba(170,120,255,.28)';x.fillRect(L,y,R-L,1);
+  // details
+  y+=34;S(900,17);T(AR?'تفاصيل المشروع':'Project details',side,y);y+=12;
+  const rows=[[AR?'المدينة':'City',d.city],[AR?'الميعاد المتوقع':'Preferred date',d.date?new Date(d.date+'T12:00:00').toLocaleDateString(AR?'ar-EG-u-nu-latn':'en-GB',{day:'numeric',month:'long',year:'numeric'}):''],[AR?'الميزانية':'Budget',d.budget]].filter(r=>r[1]);
+  for(const [k,v] of rows){y+=26;S(800,12);T(k,side,y,{fill:'#8F7FAE'});S(700,13.5);T(v,AR?R-150:L+150,y);}
+  if(d.notes){y+=28;S(800,12);T(AR?'البريف':'Brief',side,y,{fill:'#8F7FAE'});S(700,13);const ls=wrap(x,d.notes,R-L-150).slice(0,4);ls.forEach((l,i)=>T(l,AR?R-150:L+150,y+i*19));y+=(ls.length-1)*19;}
+  // how
+  y+=46;S(900,17);T(AR?'بنشتغل إزاي':'How we work',side,y);y+=20;
+  const steps=AR?[['الفكرة','بريف، وفكرة، وسكريبت مكتوب للبراند'],['الإنتاج','تصوير بفريق ومعدات كاملة'],['التسليم','إيديت، وكلر، وساوند ديزاين، جاهز للنشر']]:[['Concept','Brief, idea and a script for your brand'],['Production','Production with a full crew and kit'],['Delivery','Edit, colour and sound, ready to publish']];
+  const cw=(R-L-32)/3;
+  steps.forEach((s,i)=>{const cx=AR?R-i*(cw+16):L+i*(cw+16);x.fillStyle='rgba(255,204,120,.5)';x.fillRect(AR?cx-cw:cx,y,cw,1.5);
+    S(900,11,'Outfit');T('0'+(i+1),cx,y+24,{fill:'#FF6CAC',dir:'ltr'});S(900,15);T(s[0],AR?cx-28:cx+28,y+24);
+    S(700,11.5);wrap(x,s[1],cw-6).forEach((l,j)=>T(l,cx,y+46+j*17,{fill:'#BEB0D7'}));});
+  // terms
+  y+=104;S(900,17);T(AR?'الشروط':'Terms',side,y);
+  const terms=AR?['سعر واحد في أي مكان في مصر، والمشاوير اللي فيها مبيت بيتضاف لها الإقامة','جولتين تعديل ضمن الباقة','50% لحجز الميعاد، والباقي قبل التسليم النهائي','الأسعار نقطة بداية، والعرض النهائي بيتأكد بعد مكالمة البريف']:['One rate anywhere in Egypt; overnight trips add accommodation','Two rounds of refinement included','50% to reserve your date, balance before final delivery','Prices are a starting point; the final scope is confirmed after a brief call'];
+  S(700,12.5);terms.forEach((t,i)=>{const ty=y+26+i*21;x.beginPath();x.arc(AR?R-3:L+3,ty-4,2.6,0,7);x.fillStyle='#FF6CAC';x.fill();T(t,AR?R-14:L+14,ty,{fill:'#BEB0D7'});});
+  // next step
+  y+=26+terms.length*21+22;
+  x.save();x.beginPath();x.roundRect(L,y,R-L,58,14);const ng=x.createLinearGradient(L,0,R,0);ng.addColorStop(0,'rgba(255,204,120,.14)');ng.addColorStop(1,'rgba(255,108,172,.10)');x.fillStyle=ng;x.fill();x.restore();
+  S(800,14);T(AR?'الخطوة الجاية: ابعت رقم العرض على واتساب علشان نحجز ميعاد مكالمة البريف.':'Next step: send your proposal number on WhatsApp and we will book your brief call.',AR?R-20:L+20,y+26);
+  S(700,13,'Outfit');T('+20 113 268 0684  ·  '+d.ref,AR?R-20:L+20,y+46,{fill:'#FFCC78',dir:'ltr'});
+  // footer
+  x.fillStyle='rgba(170,120,255,.25)';x.fillRect(L,H-62,R-L,1);
+  S(800,11.5,'Outfit');x.save();x.direction='ltr';x.textAlign='left';x.fillStyle=grad(x,L,L+130);x.fillText('Light in. Story out.',L,H-38);x.restore();
+  S(400,11.5,'Outfit');x.save();x.direction='ltr';x.textAlign='right';x.fillStyle='#BEB0D7';x.fillText('+20 113 268 0684  ·  info@shotonqamra.com  ·  shotonqamra.com',R,H-38);x.restore();
+}
+function pdf(dataURL,iw,ih){
+  const bin=atob(dataURL.split(',')[1]);const img=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)img[i]=bin.charCodeAt(i);
+  const pw=595.28,ph=841.89,enc=new TextEncoder(),parts=[],offs=[];let len=0;
+  const push=b=>{parts.push(b);len+=b.length;};const s=t=>push(enc.encode(t));
+  s('%PDF-1.4\n%\xE2\xE3\xCF\xD3\n');
+  const content='q '+pw+' 0 0 '+ph+' 0 0 cm /Im0 Do Q';
+  const objs=[
+    ()=>s('<< /Type /Catalog /Pages 2 0 R >>'),
+    ()=>s('<< /Type /Pages /Kids [3 0 R] /Count 1 >>'),
+    ()=>s('<< /Type /Page /Parent 2 0 R /MediaBox [0 0 '+pw+' '+ph+'] /Resources << /XObject << /Im0 4 0 R >> >> /Contents 5 0 R >>'),
+    ()=>{s('<< /Type /XObject /Subtype /Image /Width '+iw+' /Height '+ih+' /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length '+img.length+' >>\nstream\n');push(img);s('\nendstream');},
+    ()=>s('<< /Length '+content.length+' >>\nstream\n'+content+'\nendstream'),
+  ];
+  objs.forEach((o,i)=>{offs.push(len);s((i+1)+' 0 obj\n');o();s('\nendobj\n');});
+  const xref=len;s('xref\n0 '+(objs.length+1)+'\n0000000000 65535 f \n');offs.forEach(o=>s(String(o).padStart(10,'0')+' 00000 n \n'));
+  s('trailer\n<< /Size '+(objs.length+1)+' /Root 1 0 R >>\nstartxref\n'+xref+'\n%%EOF');
+  return new Blob(parts,{type:'application/pdf'});
+}
+</script>
+</body>
+</html>
