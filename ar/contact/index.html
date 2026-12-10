@@ -223,6 +223,49 @@ textarea{min-height:120px;resize:vertical}
 @media (max-width:900px){.cl-grid{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:560px){.cl-grid{grid-template-columns:repeat(2,1fr)}.cl{min-height:148px;padding:20px 10px 14px;gap:10px}.cl .lg{height:84px}.cl img{max-height:84px;max-width:84%}.cl .nm{font-size:12px}.cl:last-child:nth-child(odd){grid-column:1/-1}}
 /* multi-page */
+.cx .lead{max-width:640px}
+.cxg{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:30px}
+.cxc{position:relative;display:flex;align-items:center;gap:16px;padding:18px 20px;border:1.5px solid var(--line);border-radius:20px;background:#fff;color:var(--text);text-decoration:none;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+a.cxc:hover,a.cxc:focus-visible{border-color:#111;box-shadow:0 5px 0 #111;transform:translateY(-2px)}
+.cxc .ci{width:56px;height:56px;flex:none;border-radius:16px;border:1.5px solid var(--line);background:#F7F5F3;display:flex;align-items:center;justify-content:center;color:#111}
+.cxc .cb{display:flex;flex-direction:column;gap:3px;min-width:0}
+.cxc small{font-family:var(--display);font-weight:800;font-size:11px;letter-spacing:.16em;color:var(--muted);text-transform:uppercase}
+.cxc b{font-family:var(--display);font-weight:900;font-size:19px;overflow-wrap:anywhere}
+.cxc .go{margin-inline-start:auto;font-family:var(--display);font-weight:900;font-size:20px;color:var(--muted)}
+.cxc.big{padding:22px;flex-wrap:wrap}
+.cxc.big b{font-size:22px}
+.cxc.dark{background:#111;border-color:#111;color:#fff}
+.cxc.dark .ci{background:linear-gradient(135deg,#FFCC78,#FF6CAC);border-color:#111}
+.cxc.dark small{color:#BDBDBD}
+.cxc .acts,.cxs .acts{display:flex;gap:8px;margin-inline-start:auto;flex-wrap:wrap}
+.pill{display:inline-flex;align-items:center;font:inherit;font-weight:800;font-size:14px;padding:9px 16px;border-radius:999px;border:1.5px solid var(--line);background:#fff;color:#111;text-decoration:none;cursor:pointer}
+.pill.pri{background:linear-gradient(90deg,#FFCC78,#FF6CAC);border-color:transparent;color:#111}
+.cxc.dark .pill:not(.pri){background:transparent;color:#fff;border-color:rgba(255,255,255,.3)}
+.cxs{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:18px;padding:20px 22px;border-radius:20px;border:1.5px dashed var(--line);background:#FBFAF9}
+.cxs .k{font-family:var(--display);font-weight:800;font-size:11px;letter-spacing:.2em;color:var(--muted)}
+[dir=rtl] .cxs .k{font-family:inherit;letter-spacing:0;font-size:14px}
+.cxs .t{font-weight:900;font-size:17px;margin-top:3px}
+nav ul li.navcta a{padding:8px 16px;border-radius:999px;background:linear-gradient(90deg,#FFCC78,#FF6CAC);color:#111 !important;font-weight:800}
+nav ul li.navcta a::after{display:none !important}
+.bkg{position:relative;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(6,auto);column-gap:16px;row-gap:0;margin-top:30px}
+.bkc{grid-row:span 6;display:grid !important;grid-template-rows:subgrid;row-gap:10px}
+.bkc .k,.bkc .n{align-self:start}.bkc .go{align-self:end}.bkc .n,.bkc .go{justify-self:start}
+.bkor{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:2;width:52px;height:52px;border-radius:50%;background:#fff;border:1.5px solid #111;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:16px;box-shadow:0 4px 0 #111}
+.bkc .badge{align-self:flex-start;font-weight:900;font-size:13px;padding:5px 12px;border-radius:999px;background:linear-gradient(90deg,#FFCC78,#FF6CAC);color:#111}
+.bkc{position:relative;display:flex;flex-direction:column;gap:10px;padding:28px 26px 26px;border:1.5px solid #111;box-shadow:0 6px 0 #111;border-radius:24px;background:#fff;color:#111;text-decoration:none;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;min-height:330px;overflow:hidden}
+.bkc:hover,.bkc:focus-visible{box-shadow:0 9px 0 #111;transform:translateY(-3px)}
+.bkc::before{content:"";position:absolute;left:0;right:0;top:0;height:8px;border-radius:24px 24px 0 0;background:linear-gradient(90deg,#FFCC78,#FF6CAC)}
+.bkc .n{font-family:var(--display);font-weight:900;font-size:13px;align-self:flex-start;padding:3px 9px;border-radius:8px;background:linear-gradient(135deg,#FFCC78,#FF6CAC);color:#111}
+.bkc .k{font-family:var(--display);font-weight:800;font-size:11px;letter-spacing:.22em;color:var(--muted);margin-top:6px}
+.bkc b{font-weight:900;font-size:clamp(28px,3.4vw,38px);line-height:1.15}
+.bkc .d{font-weight:700;font-size:15.5px;line-height:1.7;color:var(--soft)}
+.bkc .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.bkc .tags i{font-style:normal;font-weight:800;font-size:12.5px;padding:5px 11px;border-radius:999px;border:1.5px solid var(--line);background:#F7F5F3}
+.bkc .go{margin-top:auto;align-self:flex-start;font-weight:900;font-size:15px;padding:11px 18px;border-radius:999px;background:linear-gradient(90deg,#FFCC78,#FF6CAC);color:#111}
+.bkc.dark{background:#111;border-color:#111;color:#fff}
+.bkc.dark .k{color:#FFCC78}.bkc.dark .d{color:#CFCFCF}.bkc.dark .tags i{background:transparent;border-color:rgba(255,255,255,.25);color:#fff}
+.bkc.dark{box-shadow:0 6px 0 #FF6CAC}.bkc.dark:hover{box-shadow:0 9px 0 #FF6CAC}.bkc.dark::before{display:none}
+@media (max-width:760px){.bkg{display:flex;flex-direction:column;gap:16px}.bkc{display:flex !important;flex-direction:column}.bkor{position:relative;left:auto;top:auto;transform:none;margin:-4px auto}.cxg,.bkg{grid-template-columns:1fr}.cxc.big .acts{margin-inline-start:0;width:100%}.bkc{min-height:0}nav ul li.navcta{margin-top:8px}}
 .whoami{padding-bottom:clamp(36px,5vw,64px);margin-bottom:clamp(36px,5vw,64px);border-bottom:1px solid var(--line)}
 .whoami .lead{max-width:760px}
 .vid169{margin-top:26px;aspect-ratio:16/9;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#F7F5F3;box-shadow:0 18px 50px rgba(17,17,17,.10)}
@@ -311,6 +354,7 @@ input,select,textarea{background:#F7F5F3}
       <li><a href="/ar/tarekstake/" data-en="Tarek’s Take" data-ar="Tarek’s Take">Tarek’s Take</a></li>
       <li><a href="/ar/about/" data-en="About" data-ar="عن قمرة">عن قمرة</a></li>
       <li><a href="/ar/contact/" aria-current="page" data-en="Contact" data-ar="تواصل">تواصل</a></li>
+      <li class="navcta"><a href="/ar/book/" data-en="Start a project" data-ar="ابدأ مشروعك">ابدأ مشروعك</a></li>
     </ul>
     <a class="lang" id="lang" href="/contact/" hreflang="en" lang="en" style="text-decoration:none">English</a>
     <button class="burger" id="burger" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="navlist"><span></span><span></span><span></span></button>
@@ -319,53 +363,19 @@ input,select,textarea{background:#F7F5F3}
 
 <main>
 <section id="contact">
-  <div class="wrap contact">
-    <div>
-      <div class="eyebrow" data-en="Enquiries" data-ar="للتواصل">للتواصل</div>
-      <h2 data-en="Step into the qamra." data-ar="ادخل القمرة.">ادخل القمرة.</h2>
-      <p class="lead" data-en="Tell us about your brand or your project, and we’ll take it from the first idea to the final post." data-ar="احكيلنا عن البراند أو المشروع، وإحنا ناخده من أول فكرة لحد آخر بوست.">احكيلنا عن البراند أو المشروع، وإحنا ناخده من أول فكرة لحد آخر بوست.</p>
-      <div class="ways">
-        <div class="way"><div><small data-en="EMAIL" data-ar="الإيميل">الإيميل</small><span class="v" id="mail">info@shotonqamra.com</span></div><button class="copy" type="button" data-copy="mail" data-en="Copy" data-ar="نسخ">نسخ</button></div>
-        <div class="way"><div><small data-en="WHATSAPP" data-ar="واتساب">واتساب</small><span class="v" id="wa">+20 113 268 0684</span></div><div style="display:flex;gap:8px"><a class="copy" style="text-decoration:none" href="https://wa.me/201132680684" target="_blank" rel="noopener" data-en="Chat" data-ar="راسلنا">راسلنا</a><button class="copy" type="button" data-copy="wa" data-en="Copy" data-ar="نسخ">نسخ</button></div></div>
-        <div class="way"><div><small data-en="INSTAGRAM · TIKTOK · YOUTUBE" data-ar="إنستجرام · تيك توك · يوتيوب">إنستجرام · تيك توك · يوتيوب</small><span class="v">@shotonqamra</span></div></div>
-      </div>
+  <div class="wrap cx">
+    <div class="eyebrow" data-en="Get in touch" data-ar="للتواصل">للتواصل</div>
+    <h2>ادخل <span class="g">القمرة.</span></h2>
+    <p class="lead">كلّمنا من أي حتة تريحك. بنرد عليك خلال ساعات.</p>
+    <div class="cxg">
+      <div class="cxc dark big"><span class="ci"><svg width="30" height="30" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 80l6-18a34 34 0 1 1 12 12z"/><path d="M38 40c0 12 10 22 22 22l6-6-8-6-5 4c-5-2-9-6-11-11l4-5-6-8z" fill="currentColor" stroke="none"/></svg></span><span class="cb"><small>واتساب</small><b dir="ltr" id="wa">+20 113 268 0684</b></span>
+        <span class="acts"><a class="pill pri" href="https://wa.me/201132680684" target="_blank" rel="noopener">راسلنا</a><button class="pill" type="button" data-copy="wa">نسخ</button></span></div>
+      <div class="cxc big"><span class="ci"><svg width="30" height="30" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="12" y="24" width="76" height="54" rx="10"/><path d="M14 28l36 28 36-28"/></svg></span><span class="cb"><small>الإيميل</small><b dir="ltr" id="mail">info@shotonqamra.com</b></span>
+        <span class="acts"><a class="pill pri" href="mailto:info@shotonqamra.com">ابعت إيميل</a><button class="pill" type="button" data-copy="mail">نسخ</button></span></div>
+      <a class="cxc" href="https://www.instagram.com/shotonqamra" target="_blank" rel="noopener"><span class="ci"><svg width="30" height="30" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="16" y="16" width="68" height="68" rx="20"/><circle cx="50" cy="50" r="16"/><circle cx="71" cy="29" r="4" fill="currentColor"/></svg></span><span class="cb"><small>إنستجرام</small><b dir="ltr">@shotonqamra</b></span><span class="go" aria-hidden="true">←</span></a><a class="cxc" href="https://www.tiktok.com/@shotonqamra" target="_blank" rel="noopener"><span class="ci"><svg width="30" height="30" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M56 16v46a14 14 0 1 1-14-14"/><path d="M56 16c2 12 10 20 22 22"/></svg></span><span class="cb"><small>تيك توك</small><b dir="ltr">@shotonqamra</b></span><span class="go" aria-hidden="true">←</span></a><a class="cxc" href="https://www.youtube.com/@shotonqamra" target="_blank" rel="noopener"><span class="ci"><svg width="30" height="30" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="10" y="24" width="80" height="54" rx="16"/><path d="M42 38l20 13-20 13z" fill="currentColor"/></svg></span><span class="cb"><small>يوتيوب</small><b dir="ltr">@shotonqamra</b></span><span class="go" aria-hidden="true">←</span></a><a class="cxc" href="https://www.facebook.com/shotonqamra.eg/" target="_blank" rel="noopener"><span class="ci"><svg width="30" height="30" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M58 88V54h12l2-14H58v-8c0-4 2-7 7-7h8V13c-3 0-8-1-13-1-12 0-20 7-20 21v7H28v14h12v34"/></svg></span><span class="cb"><small>فيسبوك</small><b dir="ltr">@shotonqamra</b></span><span class="go" aria-hidden="true">←</span></a>
     </div>
-    <form id="form" action="https://formspree.io/f/xeaglawb" method="POST" novalidate>
-      <input type="hidden" name="_subject" value="New request from shotonqamra.com">
-      <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
-      <label><span data-en="Name" data-ar="الاسم">الاسم</span><input id="f-name" name="name" required autocomplete="name"></label>
-      <label><span data-en="Email or WhatsApp" data-ar="الإيميل أو الواتساب">الإيميل أو الواتساب</span><input id="f-contact" name="contact" required></label>
-      <label><span data-en="What do you need?" data-ar="محتاج إيه؟">محتاج إيه؟</span>
-        <select id="f-type" name="type">
-          <option data-en="Full Frame: the whole brand, A to Z" data-ar="Full Frame: البراند كله من الألف للياء">Full Frame: البراند كله من الألف للياء</option>
-          <optgroup data-en-label="Qamra Studio" data-ar-label="قمرة ستوديو" label="قمرة ستوديو">
-            <option data-en="Photography" data-ar="تصوير فوتوغرافي">تصوير فوتوغرافي</option>
-            <option data-en="Video & Reels" data-ar="فيديو وريلز">فيديو وريلز</option>
-            <option data-en="Events & Podcasts" data-ar="إيفنتات وبودكاست">إيفنتات وبودكاست</option>
-            <option data-en="Photo package (shoot + edit)" data-ar="باكدج صور (تصوير وإيديت)">باكدج صور (تصوير وإيديت)</option>
-            <option data-en="Film & reel package (shoot + edit)" data-ar="باكدج فيديو وريلز (تصوير وإيديت)">باكدج فيديو وريلز (تصوير وإيديت)</option>
-          </optgroup>
-          <optgroup data-en-label="Qamra Post" data-ar-label="قمرة بوست" label="قمرة بوست">
-            <option data-en="Video & reel editing" data-ar="مونتاج فيديو وريلز">مونتاج فيديو وريلز</option>
-            <option data-en="Colour & sound" data-ar="ألوان وصوت">ألوان وصوت</option>
-            <option data-en="Motion graphics & retouching" data-ar="موشن جرافيك وريتاتش">موشن جرافيك وريتاتش</option>
-          </optgroup>
-          <optgroup data-en-label="Qamra Digital" data-ar-label="قمرة ديجيتال" label="قمرة ديجيتال">
-            <option data-en="Branding & design" data-ar="براند وتصميم">براند وتصميم</option>
-            <option data-en="Web design" data-ar="تصميم مواقع">تصميم مواقع</option>
-            <option data-en="Social media & content" data-ar="سوشيال ميديا ومحتوى">سوشيال ميديا ومحتوى</option>
-            <option data-en="Paid ads & media buying" data-ar="إعلانات ممولة وميديا باينج">إعلانات ممولة وميديا باينج</option>
-          </optgroup>
-          <optgroup data-en-label="Qamra Academy" data-ar-label="قمرة أكاديمي" label="قمرة أكاديمي">
-            <option data-en="Workshops" data-ar="ورش">ورش</option>
-          </optgroup>
-          <option data-en="Something else" data-ar="حاجة تانية">حاجة تانية</option>
-        </select></label>
-      <label><span data-en="Tell us about the project" data-ar="احكيلنا عن المشروع">احكيلنا عن المشروع</span><textarea id="f-msg" name="message"></textarea></label>
-      <button class="btn primary" type="submit" data-en="Send enquiry" data-ar="ابعت طلبك">ابعت طلبك</button>
-      <p class="note" data-en="We usually reply within a day." data-ar="بنرد عادةً خلال يوم.">بنرد عادةً خلال يوم.</p>
-      <p class="ok" id="ok" hidden></p>
-    </form>
+    <div class="cxs"><div><div class="k">عايز تبدأ مشروع؟</div><div class="t">ابعتلنا بريف في دقيقة، وخد نسخة PDF باسمك.</div></div>
+      <div class="acts"><a class="pill pri" href="/ar/start/">خدمات منفصلة</a><a class="pill pri" href="/ar/full-frame/">الباقة الكاملة · Full Frame</a></div></div>
   </div>
 </section>
 </main>
