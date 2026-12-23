@@ -25,32 +25,52 @@ a.b.main{background:linear-gradient(90deg,#FFCC78,#FF6CAC)}
 .ic svg{width:20px;height:20px;fill:none;stroke:#111;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .tx{display:flex;flex-direction:column;min-width:0}.tx b{font-weight:900;font-size:15px}.tx small{font-family:Outfit;font-weight:600;font-size:12px;color:#555;direction:ltr;text-align:right}
 .lb{font-family:Outfit;font-weight:800;font-size:11px;letter-spacing:4px;color:#999;margin:18px 0 0;align-self:flex-start;direction:ltr}
+.lang{position:fixed;top:14px;left:14px;font-family:Outfit;font-weight:800;font-size:13px;letter-spacing:1px;border:2px solid #111;border-radius:999px;background:#fff;padding:6px 14px;box-shadow:0 3px 0 #111;cursor:pointer;color:#111}
+html[dir=ltr] .tx small{text-align:left}html[dir=ltr] .lang{left:auto;right:14px}
 .ft{margin-top:32px;display:flex;align-items:center;gap:10px;white-space:nowrap;font-family:Outfit;font-weight:700;font-size:10px;letter-spacing:4px;color:#999}
 .ft i{width:44px;height:2px;background:linear-gradient(90deg,#FFCC78,#FF6CAC)}
 </style>
 </head>
 <body>
+<button class="lang" id="lang" type="button" aria-label="Switch language">EN</button>
 <main class="w">
 <div class="logo"><span class="g">q</span>amra<i>.</i></div>
 <div class="tag">CREATIVE &amp; PRODUCTION HOUSE</div>
-<p class="line">نور بيدخل، <span class="g">وحكاية بتطلع.</span></p>
+<p class="line" data-ar-html="نور بيدخل، &lt;span class=&quot;g&quot;&gt;وحكاية بتطلع.&lt;/span&gt;" data-en-html="LIGHT IN. &lt;span class=&quot;g&quot;&gt;STORY OUT.&lt;/span&gt;">نور بيدخل، <span class="g">وحكاية بتطلع.</span></p>
 
 <div class="list">
-<a class="b main" href="https://wa.me/201132680684?text=%D8%A3%D9%87%D9%84%D9%8B%D8%A7%20%D9%82%D9%85%D8%B1%D8%A9%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D9%83%D9%85."><span class="ic"><svg viewBox="0 0 24 24"><path d="M3 21l1.6-4.7A8.5 8.5 0 1 1 8 19.6z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.3-1.3-2-1-1 1c-1-.4-2-1.4-2.4-2.4l1-1-1-2z"/></svg></span><span class="tx"><b>كلّمنا واتساب</b><small>+20 113 268 0684</small></span></a>
-<a class="b" href="tel:+201132680684"><span class="ic"><svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg></span><span class="tx"><b>اتصل بينا</b><small>+20 113 268 0684</small></span></a>
-<a class="b" href="mailto:info@shotonqamra.com"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span class="tx"><b>ابعتلنا إيميل</b><small>info@shotonqamra.com</small></span></a>
-<a class="b" href="https://shotonqamra.com/ar/start/"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span><span class="tx"><b>ابدأ مشروعك</b><small>shotonqamra.com/start</small></span></a>
-<a class="b" href="https://shotonqamra.com/ar/"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><span class="tx"><b>الموقع</b><small>shotonqamra.com</small></span></a>
-<a class="b" href="/qamra.vcf" download><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span><span class="tx"><b>احفظ رقمنا</b><small>Save contact</small></span></a>
+<a class="b main" data-ar-href="https://wa.me/201132680684?text=%D8%A3%D9%87%D9%84%D9%8B%D8%A7%20%D9%82%D9%85%D8%B1%D8%A9%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D9%83%D9%85." data-en-href="https://wa.me/201132680684?text=Hi%20Qamra%2C%20I%27d%20like%20to%20ask%20about%20your%20services." href="https://wa.me/201132680684?text=%D8%A3%D9%87%D9%84%D9%8B%D8%A7%20%D9%82%D9%85%D8%B1%D8%A9%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D9%83%D9%85."><span class="ic"><svg viewBox="0 0 24 24"><path d="M3 21l1.6-4.7A8.5 8.5 0 1 1 8 19.6z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.3-1.3-2-1-1 1c-1-.4-2-1.4-2.4-2.4l1-1-1-2z"/></svg></span><span class="tx"><b data-ar="كلّمنا واتساب" data-en="WhatsApp us">كلّمنا واتساب</b><small>+20 113 268 0684</small></span></a>
+<a class="b" href="tel:+201132680684"><span class="ic"><svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg></span><span class="tx"><b data-ar="اتصل بينا" data-en="Call us">اتصل بينا</b><small>+20 113 268 0684</small></span></a>
+<a class="b" href="mailto:info@shotonqamra.com"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span class="tx"><b data-ar="ابعتلنا إيميل" data-en="Email us">ابعتلنا إيميل</b><small>info@shotonqamra.com</small></span></a>
+<a class="b" data-ar-href="https://shotonqamra.com/ar/start/" data-en-href="https://shotonqamra.com/start/" href="https://shotonqamra.com/ar/start/"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span><span class="tx"><b data-ar="ابدأ مشروعك" data-en="Start your project">ابدأ مشروعك</b><small>shotonqamra.com/start</small></span></a>
+<a class="b" data-ar-href="https://shotonqamra.com/ar/" data-en-href="https://shotonqamra.com/" href="https://shotonqamra.com/ar/"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><span class="tx"><b data-ar="الموقع" data-en="Website">الموقع</b><small>shotonqamra.com</small></span></a>
+<a class="b" href="/qamra.vcf" download><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span><span class="tx"><b data-ar="احفظ رقمنا" data-en="Save our contact">احفظ رقمنا</b><small data-ar="Save contact" data-en="Add Qamra to your phone">Save contact</small></span></a>
 
 <div class="lb">FOLLOW · @SHOTONQAMRA</div>
 <a class="b" href="https://www.instagram.com/shotonqamra"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg></span><span class="tx"><b>Instagram</b><small>@shotonqamra</small></span></a>
 <a class="b" href="https://www.tiktok.com/@shotonqamra"><span class="ic"><svg viewBox="0 0 24 24"><path d="M14 3v11a4 4 0 1 1-4-4"/><path d="M14 3a5 5 0 0 0 5 5"/></svg></span><span class="tx"><b>TikTok</b><small>@shotonqamra</small></span></a>
 <a class="b" href="https://www.facebook.com/shotonqamra.eg/"><span class="ic"><svg viewBox="0 0 24 24"><path d="M15 3h-2a4 4 0 0 0-4 4v3H7v4h2v7h4v-7h2.5l.5-4h-3V7.5a.5.5 0 0 1 .5-.5H15z"/></svg></span><span class="tx"><b>Facebook</b><small>shotonqamra.eg</small></span></a>
 <a class="b" href="https://www.youtube.com/@shotonqamra"><span class="ic"><svg viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10 9.5v5l4.5-2.5z"/></svg></span><span class="tx"><b>YouTube</b><small>@shotonqamra</small></span></a>
-<a class="b" href="https://shotonqamra.com/ar/tarekstake/"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg></span><span class="tx"><b>Tarek's Take</b><small>حلقات تعليم التصوير</small></span></a>
+<a class="b" data-ar-href="https://shotonqamra.com/ar/tarekstake/" data-en-href="https://shotonqamra.com/tarekstake/" href="https://shotonqamra.com/ar/tarekstake/"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg></span><span class="tx"><b>Tarek's Take</b><small data-ar="حلقات تعليم التصوير" data-en="Learn camera basics">حلقات تعليم التصوير</small></span></a>
 </div>
 <div class="ft"><i></i>A BRAND BY · MOHAMED TAREK<i></i></div>
 </main>
+<script>
+(function(){
+var root=document.documentElement,btn=document.getElementById('lang');
+function set(l){
+ root.lang=l;root.dir=l==='ar'?'rtl':'ltr';btn.textContent=l==='ar'?'EN':'عربي';
+ document.title=l==='ar'?'Qamra · كل لينكاتنا':'Qamra · All our links';
+ document.querySelectorAll('[data-'+l+']').forEach(function(e){e.textContent=e.getAttribute('data-'+l)});
+ document.querySelectorAll('[data-'+l+'-html]').forEach(function(e){e.innerHTML=e.getAttribute('data-'+l+'-html')});
+ document.querySelectorAll('[data-'+l+'-href]').forEach(function(e){e.href=e.getAttribute('data-'+l+'-href')});
+ try{localStorage.setItem('qamra-lang',l)}catch(x){}
+}
+var saved=null;try{saved=localStorage.getItem('qamra-lang')}catch(x){}
+var q=new URLSearchParams(location.search).get('lang');
+set(q==='en'||q==='ar'?q:(saved||((navigator.language||'').toLowerCase().indexOf('ar')===0?'ar':'en')));
+btn.addEventListener('click',function(){set(root.lang==='ar'?'en':'ar')});
+})();
+</script>
 </body>
 </html>
